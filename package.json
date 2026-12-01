@@ -1,0 +1,14 @@
+{
+  "name": "naipe",
+  "version": "0.1.0",
+  "description": "A poker-hand roguelike deckbuilder with an exact solver and a balance lab of seeded runs.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test \"test/**/*.test.ts\""
+  }
+}
